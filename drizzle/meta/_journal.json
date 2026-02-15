@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771163705728,
+      "tag": "0000_bizarre_dark_phoenix",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771163851879,
+      "tag": "0001_vengeful_elektra",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1771166541438,
+      "tag": "0002_blushing_namorita",
+      "breakpoints": true
+    }
+  ]
+}
